@@ -15,5 +15,5 @@
     <li><a href="announcements.php" class="menu-item">Announcements</a></li>
     <li><a href="barangay_officials.php" class="menu-item">Barangay Officials</a></li>
   </ul>
-  <button class="logout-btn" onclick="window.location.href='admin_login.php'">Log Out</button>
+  <button class="logout-btn" onclick="window.location.href='includes/admin_logout.php'">Log Out</button>
   </aside>

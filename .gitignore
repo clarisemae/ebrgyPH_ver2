@@ -1,0 +1,15 @@
+.env
+.env.local
+.env.*.local
+
+myenv/
+venv/
+__pycache__/
+*.pyc
+
+admin/vendor/
+composer.phar
+
+user/uploads/
+admin/**/uploads/
+*.log
